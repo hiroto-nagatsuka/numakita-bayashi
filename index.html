@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171313">
-  <meta name="description" content="沼北ばやしの公式ホームページ。歴史、練習予定、イベント、メンバー募集などをご案内します。">
+  <meta name="description" content="沼北ばやしの公式ホームページ。歴史、役員紹介、練習予定、イベント、メンバー募集などをご案内します。">
   <title>沼北ばやし｜伝統をつなぎ、地域を盛り上げる</title>
 
   <style>
@@ -1036,6 +1036,78 @@
 }
 
     
+/* 役員紹介 */
+.officers {
+  padding: 90px 0;
+  background: #211b19;
+}
+
+.officer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.officer-card {
+  background: #302522;
+  border: 1px solid #57433c;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.officer-photo {
+  width: 100%;
+  height: 260px;
+  background: #171313;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.officer-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.officer-body {
+  padding: 24px;
+}
+
+.officer-position {
+  color: #d9a58c;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.officer-body h3 {
+  color: #fff3e8;
+  font-size: 22px;
+  margin: 8px 0 16px;
+}
+
+.officer-body p {
+  color: #e8ddd5;
+  font-size: 14px;
+  line-height: 2;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .officer-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .officer-photo {
+    height: 280px;
+  }
+}
+
+    
   </style>
 </head>
 
@@ -1059,6 +1131,7 @@
       <nav class="nav-links" id="navLinks">
         <a href="#about">私たちについて</a>
         <a href="#history">歴史</a>
+        <a href="#officers">役員紹介</a>
         <a href="#schedule">練習案内</a>
         <a href="#events">イベント</a>
         <a href="#gallery">写真</a>
@@ -1237,6 +1310,75 @@
       </div>
     </section>
 
+    
+<!-- 役員紹介 -->
+<section class="officers" id="officers">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">OUR OFFICERS</div>
+        <h2>役員紹介</h2>
+      </div>
+      <p class="section-note">
+        沼北ばやしを支える役員をご紹介します。
+      </p>
+    </div>
+
+    <div class="officer-grid">
+
+      <!-- 会長 -->
+      <article class="officer-card">
+        <div class="officer-photo">
+          <img src="IMG_1906.jpeg" alt="会長 長塚祐介">
+        </div>
+        <div class="officer-body">
+          <div class="officer-position">会長</div>
+          <h3>長塚 祐介</h3>
+          <p>
+            沼北町から沼津を盛り上げていきます！！<br>
+            随時会員募集中！みんなで楽しもう！<br>
+            よろしくお願いします。
+          </p>
+        </div>
+      </article>
+
+      <!-- 副会長 -->
+      <article class="officer-card">
+        <div class="officer-photo">
+          <img src="IMG_1895.jpeg" alt="副会長 長塚祐翔">
+        </div>
+        <div class="officer-body">
+          <div class="officer-position">副会長</div>
+          <h3>長塚 祐翔</h3>
+          <p>
+            愉快で明るくて楽しくて自由な団体です！<br>
+            安心感のある沼北ファミリーに皆さんもぜひ！<br>
+            よろしくお願いします。
+          </p>
+        </div>
+      </article>
+
+      <!-- 会計 -->
+      <article class="officer-card">
+        <div class="officer-photo">
+          <img src="IMG_1827.jpeg" alt="会計 松本ひとみ">
+        </div>
+        <div class="officer-body">
+          <div class="officer-position">会計</div>
+          <h3>松本 ひとみ</h3>
+          <p>
+            みんなで楽しく<br>
+            ドンドコドンしませんか‼️<br>
+            よろしくお願いします。
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    
     <!-- 練習案内 -->
     <section class="schedule" id="schedule">
       <div class="wrap">
