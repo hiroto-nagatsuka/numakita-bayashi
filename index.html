@@ -1107,6 +1107,70 @@
   }
 }
 
+
+/* 会費案内 */
+.membership-fee {
+  margin-top: 30px;
+  padding: 28px;
+  background: #302522;
+  border: 1px solid #8b6250;
+  border-radius: 6px;
+}
+
+.fee-heading span {
+  color: #d9a58c;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.fee-heading h3 {
+  color: #fff3e8;
+  font-size: 22px;
+  margin: 7px 0 20px;
+}
+
+.fee-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.fee-item {
+  padding: 20px;
+  background: #211b19;
+  border: 1px solid #57433c;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fee-item span {
+  color: #e8ddd5;
+  font-size: 14px;
+}
+
+.fee-item strong {
+  color: #fff3e8;
+  font-size: 23px;
+}
+
+.fee-item .fee-free {
+  color: #e5b49d;
+}
+
+.fee-note {
+  color: #c9b8ad;
+  font-size: 12px;
+  margin: 18px 0 0;
+}
+
+@media (max-width: 500px) {
+  .fee-list {
+    grid-template-columns: 1fr;
+  }
+}
+
     
   </style>
 </head>
@@ -1438,6 +1502,32 @@
             </div>
           </div>
         </div>
+
+
+
+<!-- 会費案内 -->
+<div class="membership-fee">
+  <div class="fee-heading">
+    <span>MEMBERSHIP FEE</span>
+    <h3>会費について</h3>
+  </div>
+
+  <div class="fee-list">
+    <div class="fee-item">
+      <span>大人</span>
+      <strong>年額 1,000円</strong>
+    </div>
+
+    <div class="fee-item">
+      <span>未成年</span>
+      <strong class="fee-free">無料</strong>
+    </div>
+  </div>
+
+  <p class="fee-note">
+    沼北ばやしでは、年会費制を採用しています。
+  </p>
+</div>
 
         <div class="practice-map">
           <h3>練習会場の所在地</h3>
